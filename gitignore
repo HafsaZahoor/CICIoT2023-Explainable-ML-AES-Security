@@ -1,0 +1,21 @@
+# Secret keys and local credentials
+*.key
+*.pem
+*.p12
+*.pfx
+.env
+.env.*
+!.env.example
+secrets/
+keys/
+# Temporary encrypted artifacts
+*.enc
+# Python and notebook caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+# OS files
+.DS_Store
+Thumbs.db
